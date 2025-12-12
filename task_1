@@ -2,10 +2,10 @@
 #שבוע 1
 # טליה פירון
 # תז - 323823245
-subnum <- c(1,2,3,4,5,6)
+subjects <- c(1,2,3,4,5,6)
 gender <- c("Man","Woman","Man","Woman","Man","Woman")
 depression <- c(0,1,0,1,0,1)
-final_df <- data.frame(subnum,gender,depression)
-View(final_df)
-write.csv(final_df, file = "final_df.csv")
-summary(final_df)
+df <- data.frame(subnum,gender,depression)
+View(df)
+write.csv(df, file = "subjects_depression.csv")
+summary(df)
